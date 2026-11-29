@@ -271,25 +271,56 @@ footer b{color:#fff}
   .portrait .badge{width:88px;height:88px}
   .portrait .badge strong{font-size:30px}
 }
+
+/* results (added 29 Nov 2026) */
+.res-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.res-stats .card{text-align:center;padding:18px 14px}
+.res-stats strong{display:block;font-size:clamp(30px,4.4vw,42px);font-weight:800;color:var(--green);line-height:1.2;font-variant-numeric:tabular-nums}
+.res-stats small{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+.res-stats .me{border:2px solid var(--gold)}
+.seatbar{display:flex;gap:6px;margin:6px 0 12px}
+.seatbar i{flex:1;height:30px;border-radius:7px}
+.c-fln{background:var(--green)}.c-mst{background:#E07B39}.c-bna{background:#2A9D8F}.c-rnd{background:#C9A227}
+.rlist{display:grid;gap:10px}
+.rrow{display:grid;grid-template-columns:minmax(0,1.4fr) 90px minmax(0,2fr) 70px;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.rrow .nm{font-weight:700}.rrow .nm small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.rrow .vv{font-weight:800;font-variant-numeric:tabular-nums}.rrow .vv small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.rrow .bar{height:14px;border-radius:0 7px 7px 0;background:var(--line);overflow:hidden}
+.rrow .bar span{display:block;height:100%;border-radius:0 7px 7px 0}
+.rrow .st{font-size:26px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums}
+.rrow .st small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.elected{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.elected .card{padding:16px 18px;border-top:6px solid}
+.elected ol{margin:8px 0 0;padding:0 20px 0 0;color:var(--ink)}
+.elected li{padding:2px 0}.elected li.me{font-weight:800;color:var(--green)}
+.res-det{margin-top:22px}
+.res-det summary{cursor:pointer;font-weight:700;color:var(--green)}
+.res-det table{width:100%;border-collapse:collapse;margin-top:12px;background:var(--surface);border-radius:12px;overflow:hidden;font-size:15px}
+.res-det th,.res-det td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+.res-det th{background:var(--tint);font-weight:700}
+.res-det td.n{font-variant-numeric:tabular-nums;font-weight:700;text-align:center}
+.res-det tfoot td{font-weight:800}
+@media (max-width:900px){.res-stats,.elected{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.rrow{grid-template-columns:minmax(0,1fr) 70px 52px}.rrow .bar{grid-column:1/-1;order:5}}
 </style>
 </head>
 <body>
 
 <div class="strip"><div class="wrap">
-  <b>موعدنا: السبت 28 نوفمبر 2026</b>
-  <div class="cd" id="cd" aria-label="العدّ التنازلي ليوم الاقتراع">
+  <b>النتائج: رياض عدوان عضو منتخب في المجلس الشعبي البلدي</b>
+  <div class="cd" id="cd" aria-label="العدّ التنازلي ليوم الاقتراع" hidden>
     <div><strong id="cd-d">--</strong><small>يوم</small></div>
     <div><strong id="cd-h">--</strong><small>ساعة</small></div>
     <div><strong id="cd-m">--</strong><small>دقيقة</small></div>
     <div><strong id="cd-s">--</strong><small>ثانية</small></div>
   </div>
-  <a class="mini" href="#vote">كيف تصوّت؟</a>
+  <a class="mini" href="#natija">شاهد النتائج</a>
 </div></div>
 
 <header><div class="wrap">
   <a class="brand" href="#top"><img src="logo.webp" alt="شعار حزب جبهة التحرير الوطني" width="44" height="44"><span><b>رياض عدوان</b><small>القائمة رقم 1 • الرقم 03</small></span></a>
   <nav aria-label="أقسام الصفحة"><ul>
-    <li><a href="#about">من أنا</a></li><li><a href="#vision">رؤيتي</a></li><li><a href="#commit">التزاماتي</a></li>
+    <li><a href="#natija">النتائج</a></li><li><a href="#about">من أنا</a></li><li><a href="#vision">رؤيتي</a></li><li><a href="#commit">التزاماتي</a></li>
     <li><a href="#schedule">اللقاءات</a></li><li><a href="#offices">المداومات</a></li><li><a class="cta" href="#vote">كيف تصوّت</a></li>
   </ul></nav>
 </div></header>
@@ -315,6 +346,28 @@ footer b{color:#fff}
     <div class="badge"><small>المترشح</small><strong class="num">03</strong></div>
   </div>
 </div></div>
+
+<section id="natija" class="tint"><div class="wrap">
+  <div class="head"><p class="eyebrow">نتائج الاقتراع • السبت 28 نوفمبر 2026</p><h2>رياض عدوان عضو منتخب في المجلس الشعبي البلدي</h2><p class="lead">شكرًا لكل من منحني صوته وثقته، ولكل من وضع علامة أمام الرقم 03. الثقة أمانة، والعمل يبدأ الآن من أجل الرحبات.</p></div>
+  <div class="res-stats">
+    <div class="card me"><strong class="num">211</strong><small>صوتًا لرياض عدوان</small></div>
+    <div class="card"><strong class="num">3</strong><small>ترتيبه في القائمة رقم 1</small></div>
+    <div class="card"><strong class="num">6/15</strong><small>مقاعد لحزب جبهة التحرير الوطني</small></div>
+    <div class="card"><strong class="num">37.5%</strong><small>من الأصوات المعبّر عنها</small></div>
+  </div>
+  <div class="card">
+    <h3>توزيع مقاعد المجلس الشعبي البلدي (15 مقعدًا)</h3>
+    <div class="seatbar" aria-label="6 مقاعد لجبهة التحرير الوطني، 5 لجبهة المستقبل، 2 لحركة البناء الوطني، 2 للتجمع الوطني الديمقراطي"><i class="c-fln"></i><i class="c-fln"></i><i class="c-fln"></i><i class="c-fln"></i><i class="c-fln"></i><i class="c-fln"></i><i class="c-mst"></i><i class="c-mst"></i><i class="c-mst"></i><i class="c-mst"></i><i class="c-mst"></i><i class="c-bna"></i><i class="c-bna"></i><i class="c-rnd"></i><i class="c-rnd"></i></div>
+    <div class="rlist"><div class="rrow"><div class="nm">حزب جبهة التحرير الوطني<small>القائمة 1</small></div><div class="vv"><span class="num">1,038</span><small><span class="num">37.5%</span></small></div><div class="bar"><span class="c-fln" style="width:93.8%"></span></div><div class="st"><span class="num">6</span><small>مقاعد</small></div></div><div class="rrow"><div class="nm">جبهة المستقبل<small>القائمة 3</small></div><div class="vv"><span class="num">941</span><small><span class="num">34.0%</span></small></div><div class="bar"><span class="c-mst" style="width:85.0%"></span></div><div class="st"><span class="num">5</span><small>مقاعد</small></div></div><div class="rrow"><div class="nm">حركة البناء الوطني<small>القائمة 4</small></div><div class="vv"><span class="num">433</span><small><span class="num">15.6%</span></small></div><div class="bar"><span class="c-bna" style="width:39.0%"></span></div><div class="st"><span class="num">2</span><small>مقعدان</small></div></div><div class="rrow"><div class="nm">التجمع الوطني الديمقراطي<small>القائمة 2</small></div><div class="vv"><span class="num">358</span><small><span class="num">12.9%</span></small></div><div class="bar"><span class="c-rnd" style="width:32.2%"></span></div><div class="st"><span class="num">2</span><small>مقعدان</small></div></div></div>
+    <p class="note" style="margin-top:10px">مجموع الأصوات المعبّر عنها: <span class="num">2,770</span> في 16 مكتب تصويت.</p>
+  </div>
+  <div class="elected"><div class="card" style="border-top-color:var(--green)"><h3>حزب جبهة التحرير الوطني</h3><ol><li>برغوث عمر</li><li>ضيف الله رشيد</li><li class="me">رياض عدوان</li><li>ربعي سمير</li><li>كتفي نبيل</li><li>شعبي فواز</li></ol></div><div class="card" style="border-top-color:#E07B39"><h3>جبهة المستقبل</h3><ol><li>عز الدين حسن</li><li>وشاش حمزه</li><li>عزالدين يوسف</li><li>كامل عبد الغاني</li><li>خليفه عيسى</li></ol></div><div class="card" style="border-top-color:#2A9D8F"><h3>حركة البناء الوطني</h3><ol><li>فرحات حمنة</li><li>عجوج فؤاد</li></ol></div><div class="card" style="border-top-color:#C9A227"><h3>التجمع الوطني الديمقراطي</h3><ol><li>سمام مذكور</li><li>دريس عبد الغني</li></ol></div></div>
+  <details class="res-det"><summary>أصوات رياض عدوان في كل مكتب تصويت</summary>
+    <table><thead><tr><th>المركز</th><th>المكتب</th><th>الأصوات</th><th>ترتيبه في القائمة</th></tr></thead>
+    <tbody><tr><td>مصباح دحمان</td><td>101 رجال</td><td class="n">32</td><td class="n">7</td></tr><tr><td>مصباح دحمان</td><td>201 نساء</td><td class="n">12</td><td class="n">5</td></tr><tr><td>حليمة سليمان</td><td>101 رجال</td><td class="n">18</td><td class="n">4</td></tr><tr><td>حليمة سليمان</td><td>102 رجال</td><td class="n">28</td><td class="n">2</td></tr><tr><td>حليمة سليمان</td><td>201 نساء</td><td class="n">3</td><td class="n">4</td></tr><tr><td>حليمة سليمان</td><td>202 نساء</td><td class="n">5</td><td class="n">9</td></tr><tr><td>شابلي عمر</td><td>101 رجال</td><td class="n">4</td><td class="n">15</td></tr><tr><td>شابلي عمر</td><td>201 نساء</td><td class="n">4</td><td class="n">6</td></tr><tr><td>لوجع أحمد</td><td>101 رجال</td><td class="n">26</td><td class="n">2</td></tr><tr><td>لوجع أحمد</td><td>102 رجال</td><td class="n">33</td><td class="n">1</td></tr><tr><td>لوجع أحمد</td><td>201 نساء</td><td class="n">13</td><td class="n">2</td></tr><tr><td>لوجع أحمد</td><td>202 نساء</td><td class="n">11</td><td class="n">2</td></tr><tr><td>مرغاد عياش</td><td>101 رجال</td><td class="n">4</td><td class="n">19</td></tr><tr><td>مرغاد عياش</td><td>102 رجال</td><td class="n">13</td><td class="n">9</td></tr><tr><td>مرغاد عياش</td><td>201 نساء</td><td class="n">4</td><td class="n">8</td></tr><tr><td>مرغاد عياش</td><td>202 نساء</td><td class="n">1</td><td class="n">11</td></tr></tbody><tfoot><tr><td colspan="2">المجموع</td><td class="n">211</td><td class="n">3</td></tr></tfoot></table>
+  </details>
+  <p class="note" style="margin-top:16px">النتائج محسوبة من محاضر فرز مكاتب التصويت، وتبقى غير رسمية إلى حين إعلان النتائج النهائية من الجهات المختصة.</p>
+</div></section>
 
 <section id="liqaa"><div class="wrap">
   <div class="head"><p class="eyebrow">فيديو • 9 دقائق</p><h2>لقاء مع المترشح رياض عدوان</h2><p class="lead">«الرحبات… حكاية أرض ووعد»، ثم ثمانية أسئلة يجيب عنها رياض عدوان كاملةً.</p></div>
